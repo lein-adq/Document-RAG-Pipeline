@@ -1,0 +1,18 @@
+[project]
+name = "document-rag-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.119.0",
+    "pgvector>=0.4.1",
+    "psycopg[binary,pool]>=3.2.10",
+    "pymupdf4llm>=0.0.27",
+    "sentence-transformers>=5.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.0",
+]
